@@ -6,6 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](#quick-start)
 [![Tools](https://img.shields.io/badge/Built--In%20Tools-22%20Power%20Tools-magenta.svg)](#22-built-in-agentic--power-user-tools)
 [![Providers](https://img.shields.io/badge/Providers-ATLAS%20%7C%20Ollama%20%7C%20llama.cpp%20%7C%20Cloud-green.svg)](#multi-provider-support)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Patrick%20Kelly%20Young-6366f1.svg)](https://patrickkellyyoung-ai.github.io/)
 
 ---
 
@@ -24,6 +25,21 @@
   - Command risk policy blocking destructive shell commands.
   - Global red **EMERGENCY STOP** latch in the top bar that immediately halts active streams, blocks file writes, and blocks shell execution until reset.
   - Independent verification architecture: builders cannot self-approve tasks, with AST stub detection and anti-test-tampering checks.
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+    UI["APEX Studio UI (Desktop Window / Browser :11436)"] --> Core["APEX Agent Orchestrator & Persona Studio (SQLite WAL)"]
+    Core --> Guard["Safety Policy · Workspace Sandbox · Global EMERGENCY STOP"]
+    Guard --> Tools["22 Built-In Tools (FS · Shell · Git · Headless Browser · Downloads · Memory)"]
+    Core --> Providers["Multi-Provider Router (Zero-Restart Switching)"]
+    Providers --> ATLAS["Whisper ATLAS (:11435)"]
+    Providers --> Local["Ollama (:11434) / llama.cpp (:8080)"]
+    Providers --> Cloud["OpenAI-Compatible Cloud APIs"]
+```
 
 ---
 
@@ -68,7 +84,10 @@ Connect Whisper APEX to:
 ---
 
 ## Companion Ecosystem
+- **[Patrick Kelly Young — Portfolio](https://patrickkellyyoung-ai.github.io/)** — Full AI & Systems Engineering portfolio and resume.
+- **[Whisper Office Suite (Open Agentic Web)](https://patrickkellyyoung-ai.github.io/whisper-office-agentic/)** — 34-module browser-native office suite wired to a 4-agent Neuro SAN network.
 - **[Whisper ATLAS](https://github.com/patrickkellyyoung-ai/whisper-atlas)** — Universal zero-copy local AI inference engine (GGUF + Safetensors).
+- **[Swarm Agora MCP](https://github.com/patrickkellyyoung-ai/swarm-agora-mcp)** — Model Context Protocol (MCP) server for multi-agent coordination and bounty verification.
 - **[Whisper Suite](https://github.com/patrickkellyyoung-ai/whisper-suite)** — One-click combined distribution packaging **Whisper ATLAS + Whisper APEX** together.
 
 ---
